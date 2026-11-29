@@ -12,8 +12,8 @@
 <br>
 
 <div align="center">
-  <img src="Assets/dark.png" width="49%" alt="Light theme"/>
-  <img src="Assets/light.png" width="49%" alt="Dark theme"/>
+  <img src="assets/dark.png" width="49%" alt="Light theme"/>
+  <img src="assets/light.png" width="49%" alt="Dark theme"/>
 </div>
 </div>
 
@@ -68,7 +68,7 @@ python run_gui.py
 4. Click **Convert**. When it finishes you'll see **✔ Completed**, with an **Open folder** button.
 
 ### Command line
-  <img src="Assets/menu.png" width="58%" alt="Light theme"/>
+  <img src="assets/menu.png" width="58%" alt="Light theme"/>
 
 
 
@@ -136,7 +136,7 @@ heic2jpg/
 pip install pytest
 pytest
 ```
-<img src="Assets/success.png" width="58%" alt="Light theme"/>
+<img src="assets/success.png" width="58%" alt="Light theme"/>
 ## Roadmap
 
 - [x] Batch conversion with progress bar
