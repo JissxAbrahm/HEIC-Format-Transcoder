@@ -137,14 +137,6 @@ pip install pytest
 pytest
 ```
 <img src="assets/success.png" width="58%" alt="Light theme"/>
-## Roadmap
-
-- [x] Batch conversion with progress bar
-- [x] Orientation fix and metadata options
-- [x] Modern GUI with drag and drop
-- [ ] Custom app icon
-- [ ] Remember last-used settings
-- [ ] Convert other formats (WebP, AVIF) to JPG
 
 ## Contributing
 
