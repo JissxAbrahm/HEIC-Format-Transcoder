@@ -4,12 +4,19 @@
 
 **Convert iPhone HEIC photos to JPG, PNG or WebP. Free, offline and private.**
 
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-0e75b6?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-2EA043?style=flat-square)
+![Offline](https://img.shields.io/badge/Works-100%25%20offline-8957E5?style=flat-square)
+
 <br>
 
 <div align="center">
   <img src="Assets/dark.png" width="49%" alt="Light theme"/>
   <img src="Assets/light.png" width="49%" alt="Dark theme"/>
 </div>
+</div>
+
 </div>
 
 <br>
@@ -62,6 +69,8 @@ python run_gui.py
 
 ### Command line
   <img src="Assets/menu.png" width="58%" alt="Light theme"/>
+
+
 
 ```bash
 # Convert one photo (saved next to the original)
@@ -122,12 +131,12 @@ heic2jpg/
 
 ## Run the tests
 
+
 ```bash
 pip install pytest
 pytest
 ```
-  <img src="Assets/success.png" width="58%" alt="Light theme"/>
-
+<img src="Assets/success.png" width="58%" alt="Light theme"/>
 ## Roadmap
 
 - [x] Batch conversion with progress bar
